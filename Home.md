@@ -26,7 +26,7 @@ Installation of StoX
 
 5) Open regedit in Admin mode by writing 'regedit' on startmenu and rightclicking the regedit and choose 'Run As Administrator'. Enter the admin password. Now you are able to modify keys and values in registry.
 6) Choose File->Import and select the file RunAsAdminstrator.reg. The keys and values for the choice 'Run As Administrator' will be added to the registry. Close regedit.
-7) Now you able to see the 'Run As Administrator' choice at the msi file when rightclicking.
+7) Now you are able to see the 'Run As Administrator' choice when right clicking the msi file.
 
 
 Good luck.
