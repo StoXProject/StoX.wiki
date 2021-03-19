@@ -15,9 +15,7 @@ Installation of StoX
 # Windows - Alternative 2
 1. Download the installer (zip file). Extract it to a Windows msi file (Installer created by Github Actions for StoX). Open the folder where the msi file is in File Explorer.
 2. If the msi file is blocked (since it comes from another computer), rightclick it, choose properties and choose unblock.
-3. If you are in an institute with restrictions to run msi file, rightclick the msi file and Press 'Run As Administrator'. 
-
-Note: In Windows, the menu choice 'Run as Administrator' for msi files is not activated nor visible by default and must be activated (if not activated before) by using the following procedure:  
+3. If you are in an institute with restrictions to run msi file, rightclick the msi file and Press 'Run As Administrator'. Note: In Windows, the menu choice 'Run as Administrator' for msi files is not activated nor visible by default and must be activated (if not activated before). Then run pt 4-7.
 4) Create a text file (choose a path and name you want for it) i.e. 'C:\Temp\RunAsAdministrator.reg' and paste the following into the file:
 
 > `Windows Registry Editor Version 5.00`  
