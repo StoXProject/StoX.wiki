@@ -6,7 +6,7 @@ Installation of StoX
 2. If you are in an institute with restrictions to run msi file, rightclick the msi file and Press 'Run As Administrator'. 
 
 Note: In Windows, the choice 'Run as Administrator' for msi files is not activated by default and must be activated (if not activated before) by using the following procedure:
-1) Create a text file named RunAsAdministrator.reg and paste the following into the file:
+1) Create a text file (choose a path and name you want for it) i.e. 'C:\Temp\RunAsAdministrator.reg' and paste the following into the file:
 
 > `Windows Registry Editor Version 5.00`  
 > `[HKEY_CLASSES_ROOT\Msi.Package\shell\runas]`  
@@ -14,8 +14,8 @@ Note: In Windows, the choice 'Run as Administrator' for msi files is not activat
 > `[HKEY_CLASSES_ROOT\Msi.Package\shell\runas\command]`  
 > `@="msiexec /i \"%1\""`  
 
-2) Open regedit in Admin mode by writing 'regedit' on startmenu and rightclicking the regedit and choose 'Run As Administrator'. Enter the admin password. 
-3) Choose File->Import and select the file RunAsAdminstrator.reg. The keys and values for the choice 'Run As Administrator' will be added to the registry. 
+2) Open regedit in Admin mode by writing 'regedit' on startmenu and rightclicking the regedit and choose 'Run As Administrator'. Enter the admin password. Now you are able to modify keys and values in registry.
+3) Choose File->Import and select the file RunAsAdminstrator.reg. The keys and values for the choice 'Run As Administrator' will be added to the registry. Close regedit.
 4) Now you able to see the 'Run As Administrator' choice at the msi file when rightclicking.
 
 Good luck.
