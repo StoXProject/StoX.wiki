@@ -2,7 +2,7 @@ Installation of StoX
 
 
 # Windows
-1. Download msi file
+1. Download the Windows msi file (Installer created by Github Actions for StoX)
 2. If you are in an institute with restrictions to run msi file, rightclick the msi file and Press 'Run As Administrator'. 
 
 Note: In Windows, the choice 'Run as Administrator' for msi files must be activated by using the following procedure:
@@ -16,3 +16,6 @@ Note: In Windows, the choice 'Run as Administrator' for msi files must be activa
 
 2) Open regedit in Admin mode by writing 'regedit' on startmenu and rightclicking the regedit and choose 'Run As Administrator'. Enter the admin password. 
 3) Choose File->Import and select the file RunAsAdminstrator.reg. The keys and values for the choice 'Run As Administrator' will be added to the registry. 
+4) Now you able to see the 'Run As Administrator' choice at the msi file when rightclicking.
+
+Good luck.
