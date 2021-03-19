@@ -2,7 +2,7 @@ Installation of StoX
 
 
 # Windows - Alternative 1
-1. Download the Windows msi file (Installer created by Github Actions for StoX) and open the folder where the msi file is in File Explorer.
+1. Download the installer (zip file). Extract it to a Windows msi file (Installer created by Github Actions for StoX). Open the folder where the msi file is in File Explorer.
 2. If you are in an institute with restrictions to run msi file, in File Explorer, choose (at the top menu of File Explorer) the File menu->Open Windows Powershell->Open Windows Powershell as administrator. Enter the admin password.
 3. Now write this: msiexec /i [msifile]  
    Where [msifile] is the filename of the msifile without path  
@@ -13,7 +13,7 @@ Installation of StoX
 ***
 
 # Windows - Alternative 2
-1. Download the installer (zip file). Extract it to a Windows msi file (Installer created by Github Actions for StoX)
+1. Download the installer (zip file). Extract it to a Windows msi file (Installer created by Github Actions for StoX). Open the folder where the msi file is in File Explorer.
 2. If the msi file is blocked (since it comes from another computer), rightclick it, choose properties and choose unblock.
 3. If you are in an institute with restrictions to run msi file, rightclick the msi file and Press 'Run As Administrator'. 
 
